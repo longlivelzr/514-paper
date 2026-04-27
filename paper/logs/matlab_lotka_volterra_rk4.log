@@ -1,0 +1,17 @@
+Convergence table using fine-step RK4 reference
+      h      max_error     observed_order
+    _____    __________    ______________
+
+      0.2    0.00021588           NaN    
+      0.1    1.4351e-05         3.911    
+     0.05    9.1951e-07        3.9641    
+    0.025    5.8212e-08        3.9815    
+
+
+Generated files:
+  /Users/taku9rii/Desktop/paper/figures/time_series.png
+  /Users/taku9rii/Desktop/paper/figures/phase_plane.png
+  /Users/taku9rii/Desktop/paper/figures/convergence_plot.png
+  /Users/taku9rii/Desktop/paper/figures/parameter_or_initial_condition_comparison.png
+  /Users/taku9rii/Desktop/paper/tables/convergence_table.csv
+  /Users/taku9rii/Desktop/paper/tables/convergence_table.tex

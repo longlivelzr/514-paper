@@ -1,0 +1,104 @@
+\documentclass[12pt]{article}
+
+\usepackage[margin=1.25in]{geometry}
+\usepackage{amsmath}
+\usepackage{times}
+\usepackage{setspace}
+
+\singlespacing
+
+\begin{document}
+
+\begin{center}
+    {\large \textbf{MATH/CS 514 FINAL PROJECT}}\\[0.4em]
+    DUE: 11:59PM DEC.\ 9, 2025
+\end{center}
+
+\medskip
+
+For your MATH/CS 514 final project, you will write a 4--5 page paper about
+your choice of ODE system (see the suggestions at the end of this document). Your
+paper should include:
+
+\begin{enumerate}
+    \item An explanation of the physical phenomenon that the ODE system describes.
+    What is this system used for?
+
+    \item A numerical implementation of the ODE system using one of the methods
+    discussed in Chapter 12 of the S\"{u}li and Mayers textbook (we will spend
+    most of November on this chapter). Attach the code as a separate file (and
+    do not include the code itself in your paper). Describe which method you've
+    chosen to use and why. Describe how this method is implemented for your
+    specific system (this can be pseudocode if you'd like).
+
+    \item Analyze the performance of the ODE method that you've chosen for your
+    system. Include evidence to demonstrate the convergence of your method.
+
+    \item Depending on the initial conditions and parameters chosen for your system,
+    interpret the output/dynamics of your ODE system in the context of item
+    (1). It is helpful (and more fun) to include plots for this item.
+\end{enumerate}
+
+\medskip
+\noindent\textbf{Additional formatting guidelines:}
+
+\medskip
+\noindent Your paper should be single-spaced with 1 to 1.5 inch margins and 12pt font using
+Times, Times New Roman, Computer Modern (the default \LaTeX{} font), or similar.
+You are strongly encouraged to include figures, so 4--5 pages should feel a lot shorter
+than it sounds!
+
+Please be sure to cite any resources used. You can use whichever bibliography format you are
+most familiar with (MLA, Chicago, Bib\TeX, etc.).
+
+\newpage
+
+Some suggestions of ODE systems to consider are listed below. More information
+about each of them can be found in the book \textit{Nonlinear Dynamics and Chaos}, by
+Steve Strogatz.
+
+\begin{enumerate}
+    \item The spruce budworm model:
+    \[
+        \frac{dx}{dt} = rx\!\left(1 - x/k\right) - \frac{x^{2}}{1 + x^{2}}.
+    \]
+    Here $r, k > 0$ are parameters.
+
+    \item An SIR model:
+    \[
+        \frac{dS}{dt} = -kSI, \qquad
+        \frac{dI}{dt} = kSI - \ell I, \qquad
+        \frac{dR}{dt} = \ell I.
+    \]
+    Here $k, \ell > 0$ are parameters.
+
+    \item The Lotka--Volterra model:
+    \[
+        \frac{dx}{dt} = x(1 - y), \qquad
+        \frac{dy}{dt} = \mu y(x - 1).
+    \]
+    Here $\mu > 0$ is a parameter.
+
+    \item The Lorenz equations:
+    \[
+        \frac{dx}{dt} = \sigma(y - x), \qquad
+        \frac{dy}{dt} = rx - y - xz, \qquad
+        \frac{dz}{dt} = xy - bz.
+    \]
+    Here $\sigma, r, b > 0$ are parameters.
+
+    \item Motion of a particle in a double-well potential:
+    \[
+        \frac{dx}{dt} = y, \qquad
+        \frac{dy}{dt} = x - x^{3}.
+    \]
+
+    \item The van der Pol oscillator:
+    \[
+        \frac{dx}{dt} = y, \qquad
+        \frac{dy}{dt} = -\mu(x^{2} - 1)y - x.
+    \]
+    Here $\mu \geq 0$ is a parameter.
+\end{enumerate}
+
+\end{document}
